@@ -74,17 +74,58 @@ tested, and iterated.
 
 ### ⌘ Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,git,github,nextjs,react,vue,tailwind,figma,ps,ai" alt="Toolbox" />
+#### ◇ Build
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,rust,nodejs,bun" alt="Languages and runtimes" />
 </p>
 
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,prisma,sqlite" alt="Web stack" />
+</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Codex-AI%20Coding-284779?style=flat-square" alt="Codex" />
+#### ◇ AI & Agent Systems
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-Agentic%20Coding-284779?style=flat-square" alt="OpenAI Codex" />
   <img src="https://img.shields.io/badge/Claude%20Code-Agentic%20Workflow-284779?style=flat-square" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Roblox%20Studio-Interactive%20Worlds-2F68B4?style=flat-square" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/Rhino-3D%20Modeling-428FDC?style=flat-square" alt="Rhino" />
-  <img src="https://img.shields.io/badge/Grasshopper-Parametric%20Design-428FDC?style=flat-square" alt="Grasshopper" />
+  <img src="https://img.shields.io/badge/OpenCode-Coding%20Agent-2F68B4?style=flat-square" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/MCP-Tool%20Integration-2F68B4?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Agent%20Skills-Workflow%20Design-428FDC?style=flat-square" alt="Agent Skills" />
+  <img src="https://img.shields.io/badge/Agent%20Runtime-Sandboxes%20%26%20Execution-428FDC?style=flat-square" alt="Agent Runtime" />
+</p>
+
+#### ◇ Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,cloudflare" alt="Engineering tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-Automation-284779?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Prisma-Data%20Layer-2F68B4?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/SQLite-Local%20Data-428FDC?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
+
+#### ◇ Interactive Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Roblox%20Studio-Interactive%20Worlds-284779?style=flat-square" alt="Roblox Studio" />
+  <img src="https://img.shields.io/badge/Luau-Gameplay%20Systems-284779?style=flat-square" alt="Luau" />
+  <img src="https://img.shields.io/badge/Rojo-Project%20Sync-2F68B4?style=flat-square" alt="Rojo" />
+  <img src="https://img.shields.io/badge/Wally-Package%20Management-2F68B4?style=flat-square" alt="Wally" />
+</p>
+
+#### ◇ Design & Making
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Design tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Rhino-3D%20Modeling-284779?style=flat-square" alt="Rhino" />
+  <img src="https://img.shields.io/badge/Grasshopper-Parametric%20Design-2F68B4?style=flat-square" alt="Grasshopper" />
+  <img src="https://img.shields.io/badge/InDesign-Editorial%20Design-428FDC?style=flat-square" alt="InDesign" />
 </p>
 
 
