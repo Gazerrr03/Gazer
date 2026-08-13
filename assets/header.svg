@@ -1,0 +1,55 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/>
+      <stop offset="0.42" stop-color="#182A46"/>
+      <stop offset="0.72" stop-color="#284779"/>
+      <stop offset="1" stop-color="#428FDC"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1015 30) rotate(137) scale(360 250)">
+      <stop stop-color="#9DC7F1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#9DC7F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 230) rotate(-32) scale(330 210)">
+      <stop stop-color="#2F68B4" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#2F68B4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#glowA)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#glowB)"/>
+
+  <g opacity="0.18">
+    <path d="M0 48H1200M0 96H1200M0 144H1200M0 192H1200" stroke="#9DC7F1" stroke-width="0.7"/>
+    <path d="M120 0V240M240 0V240M360 0V240M480 0V240M600 0V240M720 0V240M840 0V240M960 0V240M1080 0V240" stroke="#9DC7F1" stroke-width="0.7"/>
+  </g>
+
+  <g opacity="0.7">
+    <circle cx="1030" cy="57" r="2.4" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="93" r="1.7" fill="#9DC7F1">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1124" cy="42" r="1.4" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="955" cy="185" r="2" fill="#9DC7F1">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <circle cx="1085" cy="120" r="62" stroke="#9DC7F1" stroke-opacity="0.18"/>
+  <circle cx="1085" cy="120" r="43" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="1085" cy="120" r="8" fill="#9DC7F1" fill-opacity="0.7" filter="url(#softGlow)"/>
+  <circle cx="1085" cy="120" r="3.2" fill="#FFFFFF"/>
+
+  <text x="64" y="54" fill="#9DC7F1" font-size="13" font-weight="600" letter-spacing="3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">GAZERRR / 03</text>
+  <text x="64" y="124" fill="#FFFFFF" font-size="47" font-weight="700" letter-spacing="-1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Hey, I'm Gazerrr.</text>
+  <text x="66" y="161" fill="#D9E8F8" font-size="18" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Product thinker building AI-native tools, agents &amp; interactive systems.</text>
+  <text x="66" y="199" fill="#9DC7F1" fill-opacity="0.84" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">ideas → systems → experiments → iteration</text>
+</svg>
